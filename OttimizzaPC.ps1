@@ -1,16 +1,17 @@
 # ══════════════════════════════════════════════════════════════════════════
 # 🚀 OTTIMIZZA PC PRO - PowerShell Tool
-# Salva come: OttimizzaPC.ps1 (Codifica: UTF-8 con BOM)
-# Esegui come: Tasto destro > "Esegui con PowerShell" (Amministratore)
+# Esegui con: irm https://githubusercontent.com | iex
 # ══════════════════════════════════════════════════════════════════════════
 
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
 $Host.UI.RawUI.WindowTitle = "OTTIMIZZA PC PRO - by Mohammed Bao"
 
-# 1. Controllo e auto-elevazione privilegi di Amministratore
-if (!([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole] "Administrator")) {
-    Write-Host "`n  [!] Riavvio automatico come Amministratore in corso..." -ForegroundColor Yellow
-    Start-Process powershell.exe "-NoProfile -ExecutionPolicy Bypass -File `"$PSCommandPath`"" -Verb RunAs
+# 1. Controllo privilegi di Amministratore (Compatibile anche con iex)
+$isAdmin = ([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
+if (-not $isAdmin) {
+    Write-Host "`n  [!] Questo script richiede i privilegi di Amministratore!" -ForegroundColor Red
+    Write-Host "  [i] Chiudi, apri PowerShell come Amministratore e rilancia il comando.`n" -ForegroundColor Yellow
+    Pause
     exit
 }
 
@@ -23,7 +24,6 @@ function Write-Banner {
     Write-Host "║                          by Mohammed Bao                             ║" -ForegroundColor DarkCyan
     Write-Host "╠══════════════════════════════════════════════════════════════════════╣" -ForegroundColor Cyan
     
-    # Info rapide in tempo reale nella barra
     $os = Get-CimInstance Win32_OperatingSystem
     $ramUsed = [math]::Round(($os.TotalVisibleMemorySize - $os.FreePhysicalMemory) / 1MB, 1)
     $ramTotal = [math]::Round($os.TotalVisibleMemorySize / 1MB, 1)

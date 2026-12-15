@@ -20,7 +20,7 @@ function Write-Banner {
     param([string]$Title)
     Clear-Host
     Write-Host "╔══════════════════════════════════════════════════════════════════════╗" -ForegroundColor Cyan
-    Write-Host "║                   🚀 OTTIMIZZA PC PRO - SYSTEM TOOL                  ║" -ForegroundColor White
+    Write-Host "║                   🚀 OTTIMIZZA PC - SYSTEM TOOL                      ║" -ForegroundColor White
     Write-Host "║                          by Mohammed Bao                             ║" -ForegroundColor DarkCyan
     Write-Host "╠══════════════════════════════════════════════════════════════════════╣" -ForegroundColor Cyan
     
@@ -30,7 +30,7 @@ function Write-Banner {
     $disk = Get-CimInstance Win32_LogicalDisk -Filter "DeviceID='C:'"
     $diskFree = [math]::Round($disk.FreeSpace / 1GB, 1)
     
-    $statusLine = " PC: $env:COMPUTERNAME | RAM: $ramUsed/$ramTotal GB | Spazio C:: $diskFree GB liberi"
+    $statusLine = "PC: $env:COMPUTERNAME | RAM: $ramUsed/$ramTotal GB | Spazio C:: $diskFree GB liberi"
     Write-Host ("║ {0,-68} ║" -f $statusLine) -ForegroundColor Gray
     Write-Host "╚══════════════════════════════════════════════════════════════════════╝" -ForegroundColor Cyan
     

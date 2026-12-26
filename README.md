@@ -4,6 +4,10 @@ Uno strumento interattivo da riga di comando scritto in PowerShell per eseguire 
 
 ## ⚡ Avvio Rapido (Senza scaricare file)
 
+<img width="898" height="762" alt="Screenshot 2026-12-26 214630" src="https://github.com/user-attachments/assets/163fe6c3-562e-463a-9940-678ba3d202a5" />
+<img width="898" height="750" alt="Screenshot 2026-12-26 214613" src="https://github.com/user-attachments/assets/312869b0-35d8-4976-85bd-f0c35e748cd6" />
+
+
 Puoi avviare lo script direttamente in memoria senza salvare nulla sul PC:
 
 1. Fai clic destro sul pulsante **Start** di Windows e seleziona **Terminale (Admin)** o **Windows PowerShell (Amministratore)**.

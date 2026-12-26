@@ -2,7 +2,7 @@
 
 Uno strumento interattivo da riga di comando scritto in PowerShell per eseguire la manutenzione, la diagnostica e la pulizia rapida di Windows in un unico posto.
 
-📸 Anteprima
+# 📸 Anteprima
 
 Selezione Lingua (IT / EN / FR / ES)
 

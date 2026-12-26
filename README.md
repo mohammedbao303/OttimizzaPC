@@ -2,13 +2,13 @@
 
 Uno strumento interattivo da riga di comando scritto in PowerShell per eseguire la manutenzione, la diagnostica e la pulizia rapida di Windows in un unico posto.
 
-## 📸 Anteprima
+📸 Anteprima
 
-### Selezione Lingua (IT / EN / FR / ES)
+Selezione Lingua (IT / EN / FR / ES)
 
 <img width="898" height="762" alt="Screenshot 2026-12-26 214630" src="https://github.com/user-attachments/assets/163fe6c3-562e-463a-9940-678ba3d202a5" />
 
-### Menu Principale
+Menu Principale
 
 <img width="898" height="750" alt="Screenshot 2026-12-26 214613" src="https://github.com/user-attachments/assets/312869b0-35d8-4976-85bd-f0c35e748cd6" />
 
